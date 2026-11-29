@@ -1,6 +1,6 @@
 {
-  "run_started_at": "2026-11-29T07:34:57.314065Z",
-  "run_completed_at": "2026-11-29T07:34:59.342204Z",
+  "run_started_at": "2026-11-29T20:36:51.531207Z",
+  "run_completed_at": "2026-11-29T20:36:53.466693Z",
   "budget_warning": null,
   "ingestion": {
     "raw_signals_found": 1470,
@@ -11,8 +11,8 @@
     "signals_processed": 1,
     "publish_count": 0,
     "candidate_count": 0,
-    "archive_count": 1,
-    "ignore_count": 0
+    "archive_count": 0,
+    "ignore_count": 1
   },
   "insights": {
     "eligible_signals": 0,
