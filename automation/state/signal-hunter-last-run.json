@@ -1,7 +1,7 @@
 {
-  "last_successful_run": "2026-11-30T08:33:37Z",
+  "last_successful_run": "2026-12-01T02:20:10Z",
   "sources_scanned": 5,
-  "signals_created": 2,
+  "signals_created": 5,
   "duplicates_skipped": 3,
   "low_signal_rejected": 0
 }
