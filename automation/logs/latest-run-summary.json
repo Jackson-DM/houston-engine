@@ -1,17 +1,17 @@
 {
-  "run_started_at": "2026-12-02T02:46:56.015591Z",
-  "run_completed_at": "2026-12-02T02:46:56.911968Z",
+  "run_started_at": "2026-12-03T07:34:47.072239Z",
+  "run_completed_at": "2026-12-03T07:34:48.464811Z",
   "budget_warning": null,
   "ingestion": {
     "raw_signals_found": 20,
     "new_signals_written": 5,
-    "duplicates_skipped": 0
+    "duplicates_skipped": 5
   },
   "scoring": {
     "signals_processed": 5,
     "publish_count": 0,
-    "candidate_count": 3,
-    "archive_count": 2,
+    "candidate_count": 1,
+    "archive_count": 4,
     "ignore_count": 0
   },
   "insights": {
