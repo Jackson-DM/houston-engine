@@ -1,11 +1,11 @@
 {
-  "run_started_at": "2026-12-08T02:09:40.502598Z",
-  "run_completed_at": "2026-12-08T02:09:42.884630Z",
+  "run_started_at": "2026-12-08T18:37:56.626861Z",
+  "run_completed_at": "2026-12-08T18:37:58.487015Z",
   "budget_warning": null,
   "ingestion": {
-    "raw_signals_found": 1487,
+    "raw_signals_found": 1489,
     "new_signals_written": 5,
-    "duplicates_skipped": 1465
+    "duplicates_skipped": 1466
   },
   "scoring": {
     "signals_processed": 5,
