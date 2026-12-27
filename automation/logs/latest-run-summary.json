@@ -1,6 +1,6 @@
 {
-  "run_started_at": "2026-12-27T05:53:10.400267Z",
-  "run_completed_at": "2026-12-27T05:53:12.369875Z",
+  "run_started_at": "2026-12-27T13:27:53.249661Z",
+  "run_completed_at": "2026-12-27T13:27:54.768524Z",
   "budget_warning": null,
   "ingestion": {
     "raw_signals_found": 1532,
